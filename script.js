@@ -21,6 +21,8 @@ const playlist = [
   { title: "Lỡ Thương Nhau – Mounter x Nguyễn Hùng", src: "assets/music16.mp3" },
   { title: "Không Môn Đăng Hộ Đối – Nguyễn Vĩ (Lofi Trap)", src: "assets/music17.mp3" },
   { title: "Anh Yêu Vội Thế (Orinn Remix) – LaLa Trần", src: "assets/music18.mp3" },
+  { title: "Vì Anh Quá Đẹp Trai – Trúc Nhân ft. Wren Evans", src: "assets/music19.mp3" },
+  { title: "Đám Cưới Chuột – Lê Tiến Đạt", src: "assets/music20.mp3" },
 ];
 let currentTrack = 0;
 async function changeTrack(step) {
